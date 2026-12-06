@@ -1,2 +1,1 @@
-# 1-HR-DASHBOARD-POWER-BI
-HR Analytics Dashboard using Power BI - Employee Head count, Salary Analysis, Department Performance and Company Growth
+<img width="2606" height="2268" alt="image" src="https://github.com/user-attachments/assets/be65fa6d-6e7d-4106-9854-eceb2bac9123" />
